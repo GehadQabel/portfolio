@@ -1229,18 +1229,18 @@ export default function PortfolioPage() {
       {/* 🌟 10. CONTACT SECTION */}
       <footer
         id="contact"
-        className="bg-slate-900/95 dark:bg-[#070b14] text-white py-12 sm:py-16 px-4 sm:px-8 border-t border-slate-800 transition-colors duration-300"
+        className="bg-white dark:bg-[#070b14] text-slate-900 dark:text-white py-12 sm:py-16 px-4 sm:px-8 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300"
       >
         <div className="max-w-7xl mx-auto space-y-8">
-          <div className="bg-slate-800/90 dark:bg-slate-900/90 border border-slate-700/80 dark:border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+          <div className="bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg dark:shadow-xl transition-colors duration-300">
             <div className="space-y-2 text-center md:text-start">
-              <span className="text-[10px] sm:text-xs uppercase font-bold tracking-wider text-sky-400 bg-sky-950/80 px-3 py-1 rounded-full border border-sky-800 inline-block">
+              <span className="text-[10px] sm:text-xs uppercase font-bold tracking-wider text-sky-700 dark:text-sky-400 bg-sky-100 dark:bg-sky-950/80 px-3 py-1 rounded-full border border-sky-200 dark:border-sky-800 inline-block">
                 {t.footer.badge}
               </span>
-              <h3 className="text-xl sm:text-2xl font-black text-white">
+              <h3 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
                 {t.footer.heading}
               </h3>
-              <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-xl">
                 {t.footer.description}
               </p>
             </div>
@@ -1271,7 +1271,7 @@ export default function PortfolioPage() {
               href="https://github.com/GehadQabel"
               target="_blank"
               rel="noreferrer"
-              className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors flex items-center gap-2 border border-slate-700"
+              className="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors flex items-center gap-2 border border-slate-200 dark:border-slate-700 shadow-sm"
             >
               <Github className="w-4 h-4" />
               <span>{t.footer.github}</span>
@@ -1280,22 +1280,22 @@ export default function PortfolioPage() {
               href="https://linkedin.com/in/gehad-qabel-aa287b266"
               target="_blank"
               rel="noreferrer"
-              className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors flex items-center gap-2 border border-slate-700"
+              className="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors flex items-center gap-2 border border-slate-200 dark:border-slate-700 shadow-sm"
             >
-              <Linkedin className="w-4 h-4 text-sky-400" />
+              <Linkedin className="w-4 h-4 text-sky-600 dark:text-sky-400" />
               <span>{t.footer.linkedin}</span>
             </a>
             <a
               href="/Gehad_Qabel_CV.pdf"
               download="Gehad_Qabel_CV.pdf"
-              className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors flex items-center gap-2 border border-slate-700"
+              className="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors flex items-center gap-2 border border-slate-200 dark:border-slate-700 shadow-sm"
             >
-              <FileText className="w-4 h-4 text-emerald-400" />
+              <FileText className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               <span>{t.footer.downloadCv}</span>
             </a>
           </div>
 
-          <div className="pt-6 border-t border-slate-800 text-center text-[11px] text-slate-500">
+          <div className="pt-6 border-t border-slate-200 dark:border-slate-800 text-center text-[11px] text-slate-500 dark:text-slate-400">
             © {new Date().getFullYear()} {t.footer.copyright}
           </div>
         </div>
