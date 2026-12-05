@@ -376,7 +376,7 @@ export default function PortfolioPage() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
-            {t.automationSection.projects.map((project, index) => (
+            {t.automationSection.projects.map((project) => (
               <article
                 key={project.id}
                 className="glass-card glass-card-hover rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-xl flex flex-col justify-between space-y-5"
@@ -470,19 +470,9 @@ export default function PortfolioPage() {
                         workflow: project.videoWorkflowNote,
                       })
                     }
-                    className={`w-full px-5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
-                      index === 0
-                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white shadow-sky-500/20'
-                        : 'bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 shadow-sm'
-                    }`}
+                    className="w-full px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md shadow-sky-500/20 transition-all"
                   >
-                    <Play
-                      className={`w-4 h-4 ${
-                        index === 0
-                          ? 'text-emerald-300'
-                          : 'text-emerald-600 dark:text-emerald-400'
-                      }`}
-                    />
+                    <Play className="w-4 h-4 text-emerald-300" />
                     <span>{t.automationSection.watchDemo}</span>
                   </button>
                 </div>
@@ -512,7 +502,7 @@ export default function PortfolioPage() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
-            {t.biSection.projects.map((project, index) => (
+            {t.biSection.projects.map((project) => (
               <article
                 key={project.id}
                 className="glass-card glass-card-hover rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-xl flex flex-col justify-between space-y-5"
@@ -581,19 +571,9 @@ export default function PortfolioPage() {
                     href={project.linkedinUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className={`w-full px-5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
-                      index === 0
-                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white shadow-sky-500/20'
-                        : 'bg-white hover:bg-sky-50 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 shadow-sm'
-                    }`}
+                    className="w-full px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md shadow-sky-500/20 transition-all"
                   >
-                    <Linkedin
-                      className={`w-4 h-4 ${
-                        index === 0
-                          ? 'text-sky-200'
-                          : 'text-[#0A66C2] dark:text-sky-400'
-                      }`}
-                    />
+                    <Linkedin className="w-4 h-4 text-sky-200" />
                     <span>{t.biSection.viewPost}</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-80" />
                   </a>
