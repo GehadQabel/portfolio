@@ -1,0 +1,846 @@
+export type Lang = 'en' | 'ar';
+
+export interface RoleInfo {
+  title: string;
+  desc: string;
+}
+
+export interface ScreenshotCopy {
+  title: string;
+  category: string;
+  src: string;
+  desc: string;
+}
+
+export const translations = {
+  en: {
+    brand: {
+      name: 'Gehad Qabel',
+      badge: 'Data & AI Automation',
+      subtitle: 'BI, n8n Workflows & Enterprise Systems',
+    },
+    nav: {
+      about: 'About',
+      automation: 'AI & n8n',
+      projects: 'Systems',
+      zaad: 'ZAAD POS',
+      emdad: 'EMDAD ERP',
+      skills: 'Tech Stack',
+      contact: 'Contact',
+      openStatus: 'Open for Opportunities',
+      cvButton: 'CV',
+      toggleLang: 'عربي',
+      toggleLangAria: 'Switch to Arabic',
+      toggleThemeAria: 'Toggle Light and Dark Mode',
+      contactAria: 'Contact Gehad',
+    },
+    hero: {
+      topBadge: 'Automated Data Pipelines, BI & Enterprise Systems',
+      greetingPrefix: "Hi, I'm",
+      name: 'Gehad Qabel',
+      roleSubtitle: 'Data & AI Automation Specialist | Business Intelligence & Enterprise Systems',
+      bio: 'I design and build automated data pipelines, AI workflows (n8n, Gemini/LLMs), interactive BI dashboards, and reliable ERP/POS business systems that turn raw operational data into automated executive decisions.',
+      ctaExplore: 'Explore Flagship Work',
+      ctaCv: 'Download Full CV',
+      metrics: [
+        { title: 'n8n & AI Agents', subtitle: 'Automated Data Pipelines' },
+        { title: 'BI & Analytics', subtitle: 'Power BI, SQL & Python' },
+        { title: 'Commercial ERP', subtitle: 'Sold to Retail Client' },
+      ],
+      profileCard: {
+        role: 'Data & AI Automation Specialist',
+        bullets: [
+          'n8n Workflows & AI Agent Automation',
+          'Power BI, SQL & Python Analytics',
+          'Windows Desktop & ERP Architecture',
+        ],
+        bottomPrompt: 'View AI Workflows, ZAAD POS & EMDAD ERP Below',
+      },
+    },
+    automationSection: {
+      badge: 'AI & Data Engineering Showcase',
+      heading: 'AI Automation & Data Intelligence (n8n Workflows)',
+      subheading:
+        'End-to-end automated pipelines combining n8n orchestration, custom JavaScript processing, Gmail/Google Sheets APIs, and LLM Agents for autonomous business reporting and candidate screening.',
+      watchDemo: 'Watch Demo Video',
+      workflowLabel: 'Pipeline Flow',
+      projects: [
+        {
+          id: 'sales-pipeline',
+          badgePrimary: 'n8n Data Pipeline',
+          badgeSecondary: 'Gemini AI Agent',
+          title: 'Automated Sales & Profitability Intelligence Pipeline',
+          subtitle: 'n8n + JavaScript + Gemini AI',
+          description:
+            'An end-to-end automated reporting workflow that ingests 1,000+ sales transactions from Google Sheets, computes exact revenue, net profit, profit margins, and detects loss-making orders via a custom JavaScript engine, then uses a Gemini AI Agent to generate executive insights and send a formatted HTML dashboard email automatically.',
+          steps: [
+            '1,000+ Rows from Google Sheets',
+            'Custom JS Margin & Loss Engine',
+            'Gemini AI + HTML Executive Email',
+          ],
+          tags: [
+            'n8n',
+            'JavaScript',
+            'Gemini AI',
+            'Google Sheets API',
+            'HTML Reporting',
+            'Cron Scheduling',
+          ],
+          videoSrc: '/videos/sales-profitability-n8n.mp4',
+          videoWorkflowNote:
+            'Workflow: Automated ingestion of 1,000+ transactions, JS profitability calculations, Gemini executive analysis, and HTML email dispatch',
+        },
+        {
+          id: 'hr-agent',
+          badgePrimary: 'HR AI Agent',
+          badgeSecondary: 'Gmail Trigger',
+          title: 'AI Recruitment & CV Screening Agent',
+          subtitle: 'n8n + Gmail + OpenRouter/LLMs',
+          description:
+            'An intelligent HR automation pipeline triggered by incoming Gmail applications. It extracts text from PDF resumes, evaluates candidates against strict Job Description criteria using an AI Agent, calculates a structured match score, and logs candidate strengths, gaps, and ratings into Google Sheets.',
+          steps: [
+            'Incoming Gmail Trigger',
+            'PDF Resume Extraction',
+            'LLM Match Scoring → Google Sheets',
+          ],
+          tags: [
+            'n8n',
+            'AI Agents',
+            'PDF Extraction',
+            'Gmail API',
+            'Prompt Engineering',
+            'Google Sheets',
+          ],
+          videoSrc: '/videos/hr-recruitment-n8n.mp4',
+          videoWorkflowNote:
+            'Workflow: Real-time Gmail intake, automated PDF resume parsing, LLM candidate scoring, and structured Google Sheets logging',
+        },
+      ],
+    },
+    systemsSection: {
+      badge: 'Verified Enterprise & Desktop Systems',
+      heading: 'Business-Focused Software Solutions',
+      subheading:
+        'Real-world systems engineered for offline retail continuity, enterprise distribution workflows, and relational database integrity.',
+    },
+    zaad: {
+      badgeDesktop: 'Windows Desktop Software',
+      badgeMilestone: 'Commercial Milestone: Successfully sold to the first client',
+      title: 'ZAAD POS — Windows Desktop Retail Management System',
+      subtitle: 'Offline-First Point of Sale & Retail Operations Platform',
+      description:
+        'ZAAD POS is an offline-first Windows desktop retail management application designed to support supermarket and retail operations without requiring a continuous internet connection. The system integrates sales processing, inventory management, purchasing, customer and supplier accounts, returns, cashier shift management, and operational reporting into a unified desktop platform.',
+      btnScreenshots: 'View Screenshots',
+      btnVideo: 'Watch Demo Video',
+      btnArchitecture: 'Technical Overview',
+      subsystemsHeading: 'Comprehensive Retail & Supermarket Subsystems:',
+      pillars: {
+        pos: {
+          title: 'Point of Sale',
+          items: [
+            'Barcode scanning & sales checkout workflows',
+            'Multiple payment methods (Cash, Card, Wallet)',
+            'Split payment handling on single ticket',
+            'Full and partial sales return processing',
+          ],
+        },
+        inventory: {
+          title: 'Inventory Management',
+          items: [
+            'Product catalog and category taxonomy',
+            'Real-time stock movement & transaction ledger',
+            'Purchase batch tracking with landed costs',
+            'Perishable item expiration-date tracking',
+          ],
+        },
+        purchasing: {
+          title: 'Purchasing & Suppliers',
+          items: [
+            'Supplier purchase invoice intake',
+            'Supplier credit accounts and payment vouchers',
+            'Supplier return vouchers with stock reduction',
+            'Historical supply cost variation tracking',
+          ],
+        },
+        customers: {
+          title: 'Customers & Financial Operations',
+          items: [
+            'Customer accounts and credit/receivable tracking',
+            'Debt collection receipts and customer history',
+            'Operating expense logging by business category',
+            'Customer purchasing trend visibility',
+          ],
+        },
+        cashier: {
+          title: 'Cashier Shifts & Administration',
+          col1: [
+            'Cashier shift opening balances and handoffs',
+            'Blind cash reconciliation & drawer variance audit',
+          ],
+          col2: [
+            'Role-based access permissions (Cashier vs Manager)',
+            'Operational daily Z-reports & immutable audit records',
+          ],
+        },
+      },
+      archHeading: 'Desktop System Architecture & Data Flow',
+      archBadge: 'Strictly Local Persistence',
+      archLayers: [
+        { label: 'Layer 1 • UI', title: 'React Frontend', sub: 'Vite + Tailwind' },
+        { label: 'Layer 2 • Bridge', title: 'Electron IPC', sub: 'Context Isolation' },
+        { label: 'Layer 3 • Node', title: 'Business Logic', sub: 'Transactions' },
+        { label: 'Layer 4 • Storage', title: 'Local SQLite DB', sub: 'ACID SQLite Persistence' },
+      ],
+      archHighlights: [
+        'Continuous offline operation without internet',
+        'Atomic database transactions for every sale',
+        'Secure local desktop application runtime',
+      ],
+      videoWorkflowNote:
+        'Workflow: Real-time purchase batch registration with supplier ledger update',
+      screenshots: [
+        {
+          title: 'POS Real-Time Checkout Screen',
+          category: 'Point of Sale',
+          src: '/assets/zaad/screenshots/pos-checkout.png',
+          desc: 'High-speed cashier checkout interface with instant barcode resolution, quick-item grid, split cash/visa payments, and active customer balance verification.',
+        },
+        {
+          title: 'Thermal Receipt Generator (80mm)',
+          category: 'Point of Sale',
+          src: '/assets/zaad/screenshots/receipt-modal.png',
+          desc: 'Formatted ESC/POS thermal invoice layout with store branding, tax invoice metadata, cashier shift tracking, and itemized breakdown.',
+        },
+        {
+          title: 'Cashier Shift Management & Reconciliation',
+          category: 'Cashier & Administration',
+          src: '/assets/zaad/screenshots/shift-management.png',
+          desc: 'Opening balance registration, running cash/visa receipts, drawer discrepancy tracking, and end-of-shift reconciliation.',
+        },
+        {
+          title: 'Shift Closing & Verification Audit',
+          category: 'Cashier & Administration',
+          src: '/assets/zaad/screenshots/shift-closing.png',
+          desc: 'Blind count reconciliation comparing actual drawer cash against system expectations with mandatory discrepancy logging.',
+        },
+        {
+          title: 'Customer Accounts & Credit Health',
+          category: 'Customers & Financial Operations',
+          src: '/assets/zaad/screenshots/customer-account.png',
+          desc: 'Customer credit ledger, outstanding receivables balance, debt payment receipts, and purchase history tracking.',
+        },
+        {
+          title: 'Supplier Accounts & Purchasing Ledger',
+          category: 'Purchasing & Suppliers',
+          src: '/assets/zaad/screenshots/supplier-account.png',
+          desc: 'Supplier invoice intake, payment voucher recording, purchase returns, and supplier account balance reconciliation.',
+        },
+        {
+          title: 'Sales Invoices & Returns Archive',
+          category: 'Sales Operations',
+          src: '/assets/zaad/screenshots/invoice-history.png',
+          desc: 'Audited log of all historical sales receipts, line-item returns, customer refunds, and payment audit logs.',
+        },
+        {
+          title: 'Daily Z-Report & Operational Auditing',
+          category: 'Operational Reporting',
+          src: '/assets/zaad/screenshots/dailyz-page1.png',
+          desc: 'Comprehensive daily financial summary covering net sales, returns, gross margins, cash drawer variances, and category contributions.',
+        },
+        {
+          title: 'Local Database Backup & Security Vault',
+          category: 'Data Management',
+          src: '/assets/zaad/screenshots/backup-modal.png',
+          desc: 'One-click local SQLite database snapshot creation, backup verification, and automated archive export.',
+        },
+      ] as ScreenshotCopy[],
+    },
+    emdad: {
+      badgePlatform: 'Cloud Enterprise Platform',
+      badgeLive: 'Live Demo Available',
+      title: 'EMDAD ERP — Enterprise Distribution Management Platform',
+      subtitle: 'B2B Food & Wholesale Supply Chain Operating System',
+      description:
+        'A business management platform designed to support food distribution operations through integrated sales, purchasing, warehouse, finance, and administrative workflows. The platform enforces database-level Row-Level Security (RLS) policies, automated credit risk controls, and comprehensive compliance audit logging.',
+      btnLive: 'Launch Live Demo',
+      btnGithub: 'GitHub Repository',
+      rbacHeading: 'Explore 5 Role-Based Workspaces (RBAC):',
+      workspaceSuffix: 'Workspace',
+      roles: {
+        ADMIN: {
+          title: 'Executive Admin Dashboard',
+          desc: 'Strategic overview of daily/monthly sales volume, gross profit metrics, top accounts, average order values, and 1-click credit unblock overrides.',
+        },
+        FINANCE: {
+          title: 'Finance & Receivables',
+          desc: 'Aging receivable tracking, monthly late-fee surcharge calculations, customer debt ledgers, and formal collection receipt vouchers.',
+        },
+        WAREHOUSE: {
+          title: 'Logistics & Dispatch Queue',
+          desc: 'Price-blind item fulfillment and order packing queue, protecting commercial margin confidentiality for warehouse staff.',
+        },
+        PURCHASING: {
+          title: 'Procurement & Reorder Engine',
+          desc: 'Real-time safety stock threshold alerts, automated reorder suggestions, and open vs. late inbound supplier purchase order tracking.',
+        },
+        SALES: {
+          title: 'Sales Operations',
+          desc: 'Order intake pipeline with automated supermarket credit limit enforcement, grace-period checks, and customer status validation.',
+        },
+      } as Record<'ADMIN' | 'FINANCE' | 'WAREHOUSE' | 'PURCHASING' | 'SALES', RoleInfo>,
+      pillars: [
+        {
+          title: '🛡️ Supabase RLS Security',
+          desc: 'PostgreSQL Row-Level Security policies restricting data per user role.',
+        },
+        {
+          title: '💳 Supermarket Credit Risk Controls',
+          desc: 'Automated credit limit verification and overdue invoice order locking.',
+        },
+        {
+          title: '📜 Immutable Compliance Audit Logging',
+          desc: 'Automated trigger logging with side-by-side JSON Diff before/after states.',
+        },
+      ],
+    },
+    prototype: {
+      badge: 'Reference Architecture',
+      tag: 'Web POS Prototype',
+      title: 'Supermarket Web POS Prototype',
+      description:
+        'An exploratory web-based cashier station built with Next.js 14 and @libsql/client SQLite driver, demonstrating barcode resolution and local receipt rendering in browser environments. (Kept distinct from the full-featured desktop ZAAD POS).',
+      frameworkLabel: 'Framework:',
+      driverLabel: 'Driver:',
+      statusLabel: 'Status:',
+      statusValue: 'Prototype Reference',
+    },
+    skills: {
+      heading: 'Technical Skills & Software Engineering Expertise',
+      subheading:
+        'Organized competencies spanning AI workflow automation, business intelligence analytics, and enterprise systems engineering.',
+      dataAiCard: {
+        badge: 'Core Focus',
+        title: 'Data Analytics & AI Automation',
+        items: [
+          'n8n Workflow Automation',
+          'AI Agents & Prompt Engineering',
+          'Power BI & Power Query',
+          'Advanced Excel',
+          'SQL & Python (Pandas)',
+          'RAG & MCP Concepts',
+        ],
+      },
+      categories: [
+        {
+          key: 'frontend',
+          title: 'Desktop & Frontend Development',
+          items: [
+            'Electron.js',
+            'React.js',
+            'JavaScript',
+            'TypeScript',
+            'Next.js',
+            'Tailwind CSS',
+          ],
+        },
+        {
+          key: 'databases',
+          title: 'Databases & Data Management',
+          items: [
+            'SQLite (better-sqlite3)',
+            'PostgreSQL',
+            'Supabase',
+            'SQL Schema & Migration',
+            'Relational Database Design',
+            'ACID Data Integrity',
+          ],
+        },
+        {
+          key: 'enterprise',
+          title: 'Enterprise Application Development',
+          items: [
+            'ERP Systems',
+            'Point of Sale Systems',
+            'Inventory Management',
+            'Business Logic Architecture',
+            'Role-Based Access Control',
+            'Transaction Management',
+          ],
+        },
+        {
+          key: 'tools',
+          title: 'Development Tools & Practices',
+          items: [
+            'Git & GitHub',
+            'Debugging & Logging',
+            'Automated Testing (Vitest)',
+            'Software Architecture',
+            'API Integration',
+            'Electron Application Packaging',
+          ],
+        },
+      ],
+      secondaryLabel: 'Additional Verified Data & BI Stack:',
+      secondaryItems: [
+        'Streamlit & Plotly',
+        'Google BigQuery',
+        'Google Apps Script & Automation',
+      ],
+    },
+    modals: {
+      cvTitle: 'Gehad Qabel — Official Curriculum Vitae',
+      cvSubtitle: 'Data & AI Automation Specialist • 2 Pages Official Resume',
+      openNewTab: 'Open in New Tab',
+      downloadPdf: 'Download PDF',
+      downloadShort: 'Download (.pdf)',
+      cvFooterNote: 'Verified official CV • Computer Science (EELU) • Cairo, Egypt',
+      close: 'Close',
+      screenshotsTitle: 'ZAAD POS Screenshots',
+      screenshotsSubtitle: 'Verified Windows desktop interface captures',
+      videoDemoTitleSuffix: 'Demo Video',
+      closeVideo: 'Close Video',
+      archModalTitle: 'ZAAD POS Technical & Architectural Overview',
+      archModalSubtitle: 'Engineering breakdown of offline desktop execution',
+      archModalBlocks: [
+        {
+          title: '1. Offline-First Continuity & Zero Network Dependence',
+          body: 'The cashier station must remain 100% operational regardless of internet downtime or local LAN disruptions. The system executes against a local embedded SQLite database via better-sqlite3, ensuring zero latency barcode queries and guaranteed invoice generation during outages.',
+        },
+        {
+          title: '2. Context-Isolated IPC Architecture',
+          body: "The React UI runs in a sandboxed renderer without direct Node.js access. All file system, SQLite, and printing operations are routed through Electron's inter-process communication (IPC) preload bridge using strict channel whitelisting, preventing remote code execution vectors.",
+        },
+        {
+          title: '3. Transactional Integrity & Ledger Calculations',
+          body: 'Sales checkouts, shift openings, supplier payments, and customer credit collections run inside explicit SQLite transactions. If printer paper jams or an unhandled hardware error occurs, rollback mechanisms ensure balances and inventory counters remain mathematically consistent.',
+        },
+      ],
+      closeArch: 'Close Technical Overview',
+    },
+    footer: {
+      badge: 'Get In Touch',
+      heading: "Let's Build Intelligent Data & Business Systems",
+      description:
+        'Open to opportunities in Data Analytics, AI Workflow Automation (n8n & Agents), Business Intelligence Dashboards, and Enterprise ERP/Desktop Systems.',
+      github: 'GitHub',
+      linkedin: 'LinkedIn',
+      downloadCv: 'Download CV (PDF)',
+      copyright: 'Gehad Qabel • Faculty of Computer Science (EELU) • Cairo, Egypt',
+    },
+  },
+  ar: {
+    brand: {
+      name: 'جهاد قابل',
+      badge: 'البيانات وأتمتة AI',
+      subtitle: 'ذكاء الأعمال، أتمتة n8n وأنظمة المؤسسات',
+    },
+    nav: {
+      about: 'نبذة عني',
+      automation: 'أتمتة AI و n8n',
+      projects: 'الأنظمة',
+      zaad: 'نظام زاد',
+      emdad: 'إمداد ERP',
+      skills: 'المهارات',
+      contact: 'تواصل معي',
+      openStatus: 'متاح للعمل والمشاريع',
+      cvButton: 'السيرة الذاتية',
+      toggleLang: 'EN',
+      toggleLangAria: 'التبديل إلى اللغة الإنجليزية',
+      toggleThemeAria: 'تبديل الوضع الفاتح والداكن',
+      contactAria: 'التواصل مع جهاد',
+    },
+    hero: {
+      topBadge: 'أتمتة تدفقات البيانات، ذكاء الأعمال، وأنظمة المؤسسات',
+      greetingPrefix: 'أهلاً، أنا',
+      name: 'جهاد قابل',
+      roleSubtitle: 'أخصائي تحليل البيانات وأتمتة الذكاء الاصطناعي | ذكاء الأعمال وأنظمة المؤسسات',
+      bio: 'أقوم بتصميم وبناء خطوط بيانات مؤتمتة، ومسارات عمل بالذكاء الاصطناعي (n8n و Gemini/LLMs)، ولوحات تحكم تفاعلية لذكاء الأعمال، بالإضافة إلى أنظمة إدارة موارد المؤسسات ونقاط البيع الموثوقة (ERP/POS) التي تحول البيانات التشغيلية الخام إلى قرارات تنفيذية مؤتمتة.',
+      ctaExplore: 'استعرض أبرز الأعمال',
+      ctaCv: 'تحميل السيرة الذاتية (PDF)',
+      metrics: [
+        { title: 'n8n ووكلاء الذكاء', subtitle: 'خطوط بيانات مؤتمتة' },
+        { title: 'ذكاء الأعمال والتحليل', subtitle: 'Power BI و SQL و Python' },
+        { title: 'أنظمة ERP تجارية', subtitle: 'مُباع لأول عميل فعلي' },
+      ],
+      profileCard: {
+        role: 'أخصائي البيانات وأتمتة الذكاء الاصطناعي',
+        bullets: [
+          'أتمتة مسارات n8n ووكلاء الذكاء الاصطناعي',
+          'تحليل البيانات بلوحات Power BI و SQL و Python',
+          'هندسة تطبيقات سطح المكتب وأنظمة ERP',
+        ],
+        bottomPrompt: 'تصفح مشاريع الأتمتة والأنظمة بالأسفل',
+      },
+    },
+    automationSection: {
+      badge: 'معرض أتمتة الذكاء الاصطناعي والبيانات',
+      heading: 'أتمتة الذكاء الاصطناعي وذكاء البيانات (مسارات n8n)',
+      subheading:
+        'مسارات عمل متكاملة ومؤتمتة بالكامل تربط بين Google Sheets و Gmail ومحركات معالجة JavaScript ووكلاء الذكاء الاصطناعي (LLMs) لإصدار التقارير التنفيذية وفرز السير الذاتية تلقائياً.',
+      watchDemo: 'مشاهدة فيديو العرض',
+      workflowLabel: 'مسار التدفق',
+      projects: [
+        {
+          id: 'sales-pipeline',
+          badgePrimary: 'خط بيانات n8n',
+          badgeSecondary: 'وكيل Gemini AI',
+          title: 'منظومة ذكاء المبيعات والربحية المؤتمتة',
+          subtitle: 'n8n + JavaScript + Gemini AI',
+          description:
+            'مسار تقارير مؤتمت من البداية للنهاية يسحب أكثر من 1,000 معاملة مبيعات من Google Sheets، ويحسب بدقة صافي الإيرادات والأرباح وهوامش الربح ويكتشف الطلبات الخاسرة عبر محرك JavaScript مخصص، ثم يوظف وكيل Gemini AI لصياغة توصيات تنفيذية وإرسال لوحة تقارير HTML احترافية بالبريد الإلكتروني تلقائياً.',
+          steps: [
+            'سحب +1,000 معاملة من Sheets',
+            'محرك JS لحساب الهوامش والخسائر',
+            'تحليل Gemini AI وإرسال تقرير HTML',
+          ],
+          tags: [
+            'n8n',
+            'JavaScript',
+            'Gemini AI',
+            'Google Sheets API',
+            'تقارير HTML',
+            'جدولة Cron',
+          ],
+          videoSrc: '/videos/sales-profitability-n8n.mp4',
+          videoWorkflowNote:
+            'المسار: استيراد +1,000 معاملة، حساب الربحية والخسائر بـ JavaScript، تحليل Gemini التنفيذي، وإرسال التقرير بالبريد تلقائياً',
+        },
+        {
+          id: 'hr-agent',
+          badgePrimary: 'وكيل توظيف AI',
+          badgeSecondary: 'مشغّل Gmail',
+          title: 'وكيل الذكاء الاصطناعي للتوظيف وفرز السير الذاتية',
+          subtitle: 'n8n + Gmail + OpenRouter/LLMs',
+          description:
+            'مسار أتمتة ذكي للموارد البشرية ينطلق فور وصول طلبات التوظيف عبر Gmail؛ حيث يستخرج النصوص من ملفات السيرة الذاتية PDF، ويقيّم المرشحين وفق معايير الوصف الوظيفي الصارمة باستخدام وكيل ذكاء اصطناعي، ويحسب درجة التطابق، ثم يوثق نقاط القوة والفجوات والتقييمات في Google Sheets.',
+          steps: [
+            'استقبال الطلبات عبر Gmail',
+            'استخراج نصوص PDF للسيرة الذاتية',
+            'تقييم ومطابقة LLM ← التوثيق في Sheets',
+          ],
+          tags: [
+            'n8n',
+            'وكلاء AI',
+            'استخراج PDF',
+            'Gmail API',
+            'هندسة الأوامر',
+            'Google Sheets',
+          ],
+          videoSrc: '/videos/hr-recruitment-n8n.mp4',
+          videoWorkflowNote:
+            'المسار: استقبال فوري عبر Gmail، قراءة وتحليل PDF تلقائياً، تقييم المرشحين بالذكاء الاصطناعي، وحفظ النتائج في Google Sheets',
+        },
+      ],
+    },
+    systemsSection: {
+      badge: 'أنظمة مؤسسية وسطح مكتب موثقة',
+      heading: 'حلول برمجية موجّهة للأعمال',
+      subheading:
+        'أنظمة عملية مصممة لاستمرارية البيع بالتجزئة دون إنترنت، وإدارة سلاسل التوزيع المؤسسية، وضمان سلامة قواعد البيانات العلائقية.',
+    },
+    zaad: {
+      badgeDesktop: 'تطبيق سطح مكتب لويندوز',
+      badgeMilestone: 'إنجاز تجاري: تم بيع النظام بنجاح لأول عميل',
+      title: 'ZAAD POS — نظام إدارة السوبر ماركت ونقاط البيع لسطح المكتب',
+      subtitle: 'منصة نقاط بيع وعمليات تجزئة تعمل بدون اتصال بالإنترنت (Offline-First)',
+      description:
+        'تطبيق سطح مكتب لنظام ويندوز مصمم لإدارة عمليات السوبر ماركت والتجزئة بكفاءة كاملة دون الحاجة لاتصال دائم بالإنترنت. يدمج النظام عمليات البيع والمخزون والمشتريات وحسابات العملاء والموردين والمرتجعات وإدارة ورديات الكاشير والتقارير التشغيلية في منصة موحدة.',
+      btnScreenshots: 'استعراض اللقطات',
+      btnVideo: 'مشاهدة فيديو العرض',
+      btnArchitecture: 'نظرة تقنية ومعمارية',
+      subsystemsHeading: 'منظومات التجزئة والسوبر ماركت المتكاملة:',
+      pillars: {
+        pos: {
+          title: 'نقاط البيع والكاشير',
+          items: [
+            'مسح الباركود وسير عمل الفواتير السريع',
+            'طرق دفع متعددة (نقدي، فيزا، محافظ)',
+            'دعم الدفع المقسّم في الفاتورة الواحدة',
+            'معالجة مرتجعات البيع الكلية والجزئية',
+          ],
+        },
+        inventory: {
+          title: 'إدارة المخزون',
+          items: [
+            'كتالوج المنتجات وتصنيفات الأقسام',
+            'تتبع حركة المخزون الفورية وسجل المعاملات',
+            'تتبع تشغيلات الشراء والتكلفة الفعلية',
+            'مراقبة تواريخ الصلاحية للمنتجات الغذائية',
+          ],
+        },
+        purchasing: {
+          title: 'المشتريات والموردون',
+          items: [
+            'إدخال فواتير الشراء من الموردين',
+            'حسابات الموردين الآجلة وسندات الدفع',
+            'إشعارات مرتجعات الموردين مع خصم المخزون',
+            'تتبع تغيّر تكاليف التوريد التاريخية',
+          ],
+        },
+        customers: {
+          title: 'العملاء والعمليات المالية',
+          items: [
+            'حسابات العملاء وتتبع الأرصدة الآجلة',
+            'سندات تحصيل الديون وسجل مشتريات العميل',
+            'تسجيل المصروفات التشغيلية حسب الفئة',
+            'متابعة مؤشرات وسلوك شراء العملاء',
+          ],
+        },
+        cashier: {
+          title: 'ورديات الكاشير والإدارة',
+          col1: [
+            'الأرصدة الافتتاحية للورديات وتسليم الدرج',
+            'جرد النقدية الأعمى وتدقيق فروقات الدرج',
+          ],
+          col2: [
+            'صلاحيات وصول حسب الدور (كاشير مقابل مدير)',
+            'تقارير Z اليومية وسجلات التدقيق غير القابلة للتعديل',
+          ],
+        },
+      },
+      archHeading: 'معمارية نظام سطح المكتب وتدفق البيانات',
+      archBadge: 'حفظ محلي بالكامل',
+      archLayers: [
+        { label: 'الطبقة 1 • الواجهة', title: 'React Frontend', sub: 'Vite + Tailwind' },
+        { label: 'الطبقة 2 • الجسر', title: 'Electron IPC', sub: 'عزل السياق الآمن' },
+        { label: 'الطبقة 3 • المنطق', title: 'منطق الأعمال', sub: 'المعاملات والتقارير' },
+        { label: 'الطبقة 4 • التخزين', title: 'قاعدة SQLite محلية', sub: 'تخزين ACID آمن' },
+      ],
+      archHighlights: [
+        'تشغيل مستمر بالكامل بدون إنترنت',
+        'معاملات قاعدة بيانات ذرية لكل عملية بيع',
+        'بيئة تشغيل محلية معزولة وآمنة',
+      ],
+      videoWorkflowNote:
+        'المسار: تسجيل دفعات المشتريات لحظياً مع تحديث كشف حساب المورد تلقائياً',
+      screenshots: [
+        {
+          title: 'شاشة البيع الفوري (POS Checkout)',
+          category: 'نقاط البيع',
+          src: '/assets/zaad/screenshots/pos-checkout.png',
+          desc: 'واجهة كاشير فائقة السرعة لقراءة الباركود، شبكة الأصناف السريعة، الدفع المختلط، والتحقق من رصيد العميل.',
+        },
+        {
+          title: 'إيصال الطباعة الحرارية (80 مم)',
+          category: 'نقاط البيع',
+          src: '/assets/zaad/screenshots/receipt-modal.png',
+          desc: 'تصميم فاتورة حرارية ESC/POS متكامل يضم بيانات المتجر ورقم الوردية وتفاصيل الأصناف.',
+        },
+        {
+          title: 'إدارة ومطابقة ورديات الكاشير',
+          category: 'الورديات والإدارة',
+          src: '/assets/zaad/screenshots/shift-management.png',
+          desc: 'تسجيل الرصيد الافتتاحي ومتابعة المتحصلات النقدية والبطاقات ومطابقة نهاية الوردية.',
+        },
+        {
+          title: 'إغلاق الوردية وتدقيق العهدة',
+          category: 'الورديات والإدارة',
+          src: '/assets/zaad/screenshots/shift-closing.png',
+          desc: 'جرد فعلي يقارن النقدية الموجودة بالدرج بما يتوقعه النظام مع توثيق الفروقات.',
+        },
+        {
+          title: 'حسابات العملاء والائتمان',
+          category: 'العملاء والمالية',
+          src: '/assets/zaad/screenshots/customer-account.png',
+          desc: 'دفتر حسابات العملاء والمديونيات المستحقة وسندات السداد وسجل المشتريات.',
+        },
+        {
+          title: 'حسابات الموردين ودفتر المشتريات',
+          category: 'المشتريات والموردون',
+          src: '/assets/zaad/screenshots/supplier-account.png',
+          desc: 'استلام فواتير الموردين، سندات الدفع، مرتجعات التوريد، ومطابقة الأرصدة.',
+        },
+        {
+          title: 'أرشيف فواتير البيع والمرتجعات',
+          category: 'عمليات المبيعات',
+          src: '/assets/zaad/screenshots/invoice-history.png',
+          desc: 'سجل مراجع لكافة الفواتير التاريخية ومرتجعات الأصناف وحركات الاسترداد.',
+        },
+        {
+          title: 'تقرير الإغلاق اليومي Z-Report',
+          category: 'التقارير التشغيلية',
+          src: '/assets/zaad/screenshots/dailyz-page1.png',
+          desc: 'ملخص مالي يومي شامل يغطي صافي المبيعات والمرتجعات والهوامش وفروقات الدرج.',
+        },
+        {
+          title: 'النسخ الاحتياطي المحلي والأمان',
+          category: 'إدارة البيانات',
+          src: '/assets/zaad/screenshots/backup-modal.png',
+          desc: 'أخذ نسخة احتياطية فورية لقاعدة بيانات SQLite بضغطة زر والتحقق من سلامتها.',
+        },
+      ] as ScreenshotCopy[],
+    },
+    emdad: {
+      badgePlatform: 'منصة مؤسسية سحابية',
+      badgeLive: 'نسخة تجريبية حية متاحة',
+      title: 'EMDAD ERP — منصة إدارة التوزيع والمؤسسات الغذائية',
+      subtitle: 'نظام تشغيل لسلاسل الإمداد الغذائي وتجارة الجملة (B2B)',
+      description:
+        'منصة إدارة أعمال مصممة لدعم عمليات التوزيع الغذائي من خلال توحيد مسارات المبيعات والمشتريات والمستودعات والمالية والإدارة. تطبق المنصة سياسات أمان الصفوف على مستوى قاعدة البيانات (RLS)، وضوابط آلية لمخاطر الائتمان، وسجلات تدقيق امتثال شاملة.',
+      btnLive: 'تشغيل العرض الحي',
+      btnGithub: 'مستودع GitHub',
+      rbacHeading: 'استكشف مساحات العمل حسب الدور (5 أدوار RBAC):',
+      workspaceSuffix: 'مساحة عمل',
+      roles: {
+        ADMIN: {
+          title: 'لوحة تحكم الإدارة التنفيذية',
+          desc: 'نظرة استراتيجية على حجم المبيعات اليومي والشهري، وإجمالي الأرباح، وكبار العملاء، ومتوسط قيمة الطلب، مع صلاحية فك حظر الائتمان بضغطة واحدة.',
+        },
+        FINANCE: {
+          title: 'المالية والتحصيلات',
+          desc: 'تتبع أعمار الديون، وحساب غرامات التأخير الشهرية، ودفاتر مديونيات العملاء، وإصدار سندات التحصيل الرسمية.',
+        },
+        WAREHOUSE: {
+          title: 'اللوجستيات وطابور التجهيز',
+          desc: 'طابور تجهيز وتعبئة الطلبات بدون إظهار الأسعار، لحماية سرية هوامش الربح التجارية داخل المستودع.',
+        },
+        PURCHASING: {
+          title: 'المشتريات ومحرك إعادة الطلب',
+          desc: 'تنبيهات حد الأمان للمخزون في الوقت الفعلي، واقتراحات إعادة الطلب الآلية، وتتبع أوامر الشراء المفتوحة والمتأخرة.',
+        },
+        SALES: {
+          title: 'عمليات المبيعات',
+          desc: 'خط استقبال الطلبات مع تطبيق آلي لحدود ائتمان السوبر ماركت، وفحص فترات السماح، والتحقق من حالة العميل.',
+        },
+      } as Record<'ADMIN' | 'FINANCE' | 'WAREHOUSE' | 'PURCHASING' | 'SALES', RoleInfo>,
+      pillars: [
+        {
+          title: '🛡️ أمان Supabase RLS',
+          desc: 'سياسات Row-Level Security في PostgreSQL لتقييد البيانات حسب دور كل مستخدم.',
+        },
+        {
+          title: '💳 ضوابط مخاطر الائتمان',
+          desc: 'التحقق الآلي من الحد الائتماني وإيقاف الطلبات عند وجود فواتير متأخرة.',
+        },
+        {
+          title: '📜 سجل تدقيق غير قابل للتعديل',
+          desc: 'توثيق تلقائي للتغييرات عبر مقارنة JSON قبل وبعد التعديل.',
+        },
+      ],
+    },
+    prototype: {
+      badge: 'مرجع معماري',
+      tag: 'نموذج ويب POS',
+      title: 'نموذج أولي لنقطة بيع السوبر ماركت على الويب',
+      description:
+        'محطة كاشير استكشافية عبر الويب مبنية باستخدام Next.js 14 ومشغل @libsql/client SQLite، تعرض قراءة الباركود وطباعة الإيصال داخل المتصفح (مشروع منفصل تماماً عن نظام ZAAD POS المكتبي المتكامل).',
+      frameworkLabel: 'إطار العمل:',
+      driverLabel: 'المشغّل:',
+      statusLabel: 'الحالة:',
+      statusValue: 'نموذج مرجعي',
+    },
+    skills: {
+      heading: 'المهارات التقنية والخبرات الهندسية',
+      subheading:
+        'كفاءات متكاملة تجمع بين أتمتة الذكاء الاصطناعي، وتحليلات ذكاء الأعمال، وهندسة أنظمة المؤسسات.',
+      dataAiCard: {
+        badge: 'التخصص الأساسي',
+        title: 'تحليل البيانات وأتمتة الذكاء الاصطناعي',
+        items: [
+          'أتمتة مسارات عمل n8n',
+          'وكلاء الذكاء الاصطناعي وهندسة الأوامر',
+          'Power BI و Power Query',
+          'إكسل المتقدم (Advanced Excel)',
+          'SQL و Python (Pandas)',
+          'مفاهيم RAG و MCP',
+        ],
+      },
+      categories: [
+        {
+          key: 'frontend',
+          title: 'تطوير سطح المكتب والواجهات',
+          items: [
+            'Electron.js',
+            'React.js',
+            'JavaScript',
+            'TypeScript',
+            'Next.js',
+            'Tailwind CSS',
+          ],
+        },
+        {
+          key: 'databases',
+          title: 'قواعد البيانات وإدارة البيانات',
+          items: [
+            'SQLite (better-sqlite3)',
+            'PostgreSQL',
+            'Supabase',
+            'تصميم وترحيل مخططات SQL',
+            'تصميم قواعد البيانات العلائقية',
+            'تكامل البيانات بمعايير ACID',
+          ],
+        },
+        {
+          key: 'enterprise',
+          title: 'تطوير أنظمة المؤسسات',
+          items: [
+            'أنظمة تخطيط موارد المؤسسات ERP',
+            'أنظمة نقاط البيع POS',
+            'إدارة المخزون والتشغيلات',
+            'هندسة منطق الأعمال',
+            'التحكم في الصلاحيات RBAC',
+            'إدارة المعاملات المالية',
+          ],
+        },
+        {
+          key: 'tools',
+          title: 'أدوات وممارسات التطوير',
+          items: [
+            'Git و GitHub',
+            'التشخيص وتسجيل الأخطاء',
+            'الاختبار المؤتمت (Vitest)',
+            'هندسة البرمجيات',
+            'تكامل واجهات API',
+            'تحزيم تطبيقات Electron',
+          ],
+        },
+      ],
+      secondaryLabel: 'خبرات بيانات وذكاء أعمال إضافية:',
+      secondaryItems: [
+        'Streamlit و Plotly',
+        'Google BigQuery',
+        'Google Apps Script والأتمتة',
+      ],
+    },
+    modals: {
+      cvTitle: 'جهاد قابل — السيرة الذاتية الرسمية',
+      cvSubtitle: 'أخصائي البيانات وأتمتة AI • السيرة الذاتية الرسمية (صفحتان)',
+      openNewTab: 'فتح في تبويب جديد',
+      downloadPdf: 'تحميل PDF',
+      downloadShort: 'تحميل (.pdf)',
+      cvFooterNote: 'سيرة ذاتية معتمدة • كلية الحاسبات وتكنولوجيا المعلومات (EELU) • القاهرة، مصر',
+      close: 'إغلاق',
+      screenshotsTitle: 'لقطات شاشة ZAAD POS',
+      screenshotsSubtitle: 'لقطات حقيقية موثقة من واجهة تطبيق سطح المكتب',
+      videoDemoTitleSuffix: 'عرض توضيحي بالفيديو',
+      closeVideo: 'إغلاق الفيديو',
+      archModalTitle: 'النظرة التقنية والمعمارية لنظام ZAAD POS',
+      archModalSubtitle: 'تفصيل هندسي لآلية التشغيل المحلي دون إنترنت',
+      archModalBlocks: [
+        {
+          title: '1. الاستمرارية بدون إنترنت وعدم الاعتماد على الشبكة',
+          body: 'تعمل محطة الكاشير بكفاءة 100% بغض النظر عن انقطاع الإنترنت أو الشبكة الداخلية. يعتمد النظام على قاعدة بيانات SQLite مدمجة عبر better-sqlite3، مما يضمن استعلامات فورية للباركود وإصدار الفواتير في جميع الظروف.',
+        },
+        {
+          title: '2. معمارية IPC معزولة السياق',
+          body: 'تعمل واجهة React داخل بيئة عرض معزولة دون وصول مباشر لنظام Node.js، ويتم توجيه كافة عمليات الملفات والطباعة وقاعدة البيانات عبر جسر Electron IPC بقنوات محددة ومصرّح بها فقط.',
+        },
+        {
+          title: '3. سلامة المعاملات وحسابات الدفاتر',
+          body: 'تُنفّذ عمليات البيع وإغلاق الورديات وسداد الموردين وتحصيل العملاء داخل معاملات SQLite صريحة (Transactions)، مع آليات تراجع (Rollback) تضمن اتزان الأرصدة والمخزون عند أي عطل مفاجئ.',
+        },
+      ],
+      closeArch: 'إغلاق النظرة التقنية',
+    },
+    footer: {
+      badge: 'تواصل معي',
+      heading: 'لنبني معاً أنظمة بيانات وأعمال ذكية وموثوقة',
+      description:
+        'متاح لفرص العمل والمشاريع في تحليل البيانات، وأتمتة مسارات الذكاء الاصطناعي (n8n و Agents)، ولوحات ذكاء الأعمال، وأنظمة ERP وسطح المكتب.',
+      github: 'GitHub',
+      linkedin: 'LinkedIn',
+      downloadCv: 'تحميل السيرة الذاتية (PDF)',
+      copyright: 'جهاد قابل • كلية الحاسبات وتكنولوجيا المعلومات (EELU) • القاهرة، مصر',
+    },
+  },
+} as const;

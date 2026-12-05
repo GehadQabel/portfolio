@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Gehad Qabel • Software Developer | Desktop Applications & ERP Systems',
-  description: 'Portfolio of Gehad Qabel - Software Developer focused on building reliable Windows desktop applications, offline-first POS systems, ERP platforms, and database-driven business solutions.',
+  title: 'Gehad Qabel • Data & AI Automation Specialist | BI & Enterprise Systems',
+  description: 'Portfolio of Gehad Qabel — Data & AI Automation Specialist building automated n8n & LLM workflows, Power BI & Python analytics dashboards, and reliable ERP/POS business systems.',
 };
 
 export default function RootLayout({
