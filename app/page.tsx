@@ -42,6 +42,12 @@ interface VideoDemoState {
   workflow: string;
 }
 
+interface DashboardPreviewState {
+  title: string;
+  src: string;
+  description: string;
+}
+
 export default function PortfolioPage() {
   const [selectedRolePreview, setSelectedRolePreview] = useState<
     'ADMIN' | 'FINANCE' | 'WAREHOUSE' | 'PURCHASING' | 'SALES'
@@ -53,6 +59,8 @@ export default function PortfolioPage() {
   const [activeVideoDemo, setActiveVideoDemo] = useState<VideoDemoState | null>(
     null
   );
+  const [activeDashboardPreview, setActiveDashboardPreview] =
+    useState<DashboardPreviewState | null>(null);
   const [selectedScreenshotIndex, setSelectedScreenshotIndex] = useState(0);
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [lang, setLang] = useState<Lang>('en');
@@ -156,6 +164,9 @@ export default function PortfolioPage() {
           </a>
           <a href="#automation" className="hover:text-sky-600 dark:hover:text-sky-400 transition-colors whitespace-nowrap">
             {t.nav.automation}
+          </a>
+          <a href="#bi" className="hover:text-sky-600 dark:hover:text-sky-400 transition-colors whitespace-nowrap">
+            {t.nav.bi}
           </a>
           <a href="#zaad" className="hover:text-sky-600 dark:hover:text-sky-400 transition-colors whitespace-nowrap">
             {t.nav.zaad}
@@ -474,10 +485,116 @@ export default function PortfolioPage() {
         </div>
       </section>
 
+      {/* 🌟 2B. BUSINESS INTELLIGENCE & DATA ANALYTICS (POWER BI) */}
+      <section
+        id="bi"
+        className="bg-slate-50/50 dark:bg-[#0a0f1d] py-12 sm:py-20 transition-colors duration-300"
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10 sm:space-y-12">
+          <div className="text-center max-w-3xl mx-auto space-y-3">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-sky-700 dark:text-sky-300 bg-sky-100 dark:bg-sky-950/80 px-3.5 py-1 rounded-full border border-sky-200 dark:border-sky-800">
+              <BarChart3 className="w-3.5 h-3.5" />
+              <span>{t.biSection.badge}</span>
+            </span>
+            <h2 className="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
+              {t.biSection.heading}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              {t.biSection.subheading}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+            {t.biSection.projects.map((project, index) => (
+              <article
+                key={project.id}
+                className="glass-card glass-card-hover rounded-3xl p-5 sm:p-7 border border-slate-200 dark:border-slate-800 shadow-xl flex flex-col justify-between space-y-5"
+              >
+                <div className="space-y-4">
+                  {/* Badges */}
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold border border-amber-200 dark:border-amber-800 flex items-center gap-1.5">
+                      <BarChart3 className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
+                      <span>{project.badgePrimary}</span>
+                    </span>
+                    <span className="px-3 py-1 rounded-full bg-sky-50 dark:bg-sky-950/60 text-sky-800 dark:text-sky-300 text-xs font-bold border border-sky-200 dark:border-sky-800">
+                      {project.badgeSecondary}
+                    </span>
+                  </div>
+
+                  {/* Title & Description */}
+                  <div className="space-y-2">
+                    <h3 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-white leading-snug">
+                      {project.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                      {project.description}
+                    </p>
+                  </div>
+
+                  {/* Tech Tags */}
+                  <div className="flex flex-wrap gap-1.5 pt-1 text-xs font-bold text-slate-700 dark:text-slate-200">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-2.5 py-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Dashboard Screenshot Preview + View LinkedIn Post CTA */}
+                <div className="space-y-3 pt-2">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setActiveDashboardPreview({
+                        title: project.title,
+                        src: project.imageSrc,
+                        description: project.description,
+                      })
+                    }
+                    className="group relative w-full rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 aspect-[16/9] flex items-center justify-center shadow-inner cursor-zoom-in"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={project.imageSrc}
+                      alt={project.title}
+                      className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <span className="absolute bottom-2.5 end-2.5 px-2.5 py-1 rounded-lg bg-slate-900/75 text-white text-[10px] font-bold backdrop-blur-sm opacity-90 group-hover:opacity-100 flex items-center gap-1">
+                      <ImageIcon className="w-3 h-3 text-sky-400" />
+                      <span>{t.biSection.clickToZoom}</span>
+                    </span>
+                  </button>
+
+                  <a
+                    href={project.linkedinUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={`w-full px-5 py-2.5 rounded-xl text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
+                      index === 0
+                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 shadow-sky-500/20'
+                        : 'bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 border border-slate-800 dark:border-slate-700'
+                    }`}
+                  >
+                    <Linkedin className="w-4 h-4 text-sky-300 dark:text-sky-400" />
+                    <span>{t.biSection.viewPost}</span>
+                    <ExternalLink className="w-3.5 h-3.5 opacity-80" />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 🌟 3. FEATURED ENTERPRISE & DESKTOP SOFTWARE SYSTEMS SECTION */}
       <section
         id="projects"
-        className="bg-slate-50/50 dark:bg-[#0a0f1d] py-12 sm:py-20 transition-colors duration-300"
+        className="bg-slate-100/70 dark:bg-slate-950/60 py-12 sm:py-20 border-y border-slate-200 dark:border-slate-800 transition-colors duration-300"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10 sm:space-y-16">
           <div className="text-center max-w-2xl mx-auto space-y-3">
@@ -888,7 +1005,7 @@ export default function PortfolioPage() {
       {/* 🌟 6. TECHNICAL SKILLS & SOFTWARE ENGINEERING EXPERTISE */}
       <section
         id="skills"
-        className="bg-slate-100/70 dark:bg-slate-950/60 py-12 sm:py-20 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300"
+        className="bg-slate-50/50 dark:bg-[#0a0f1d] py-12 sm:py-20 transition-colors duration-300"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-12">
           <div className="text-center max-w-2xl mx-auto space-y-3">
@@ -1172,6 +1289,43 @@ export default function PortfolioPage() {
                 {t.modals.closeVideo}
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* 🌟 POWER BI DASHBOARD ZOOM LIGHTBOX MODAL */}
+      {activeDashboardPreview && (
+        <div
+          className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4"
+          onClick={() => setActiveDashboardPreview(null)}
+        >
+          <div
+            className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-6 max-w-5xl w-full shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800 gap-2">
+              <h3 className="text-sm sm:text-base font-black text-slate-900 dark:text-white flex items-center gap-2">
+                <BarChart3 className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0" />
+                <span>{activeDashboardPreview.title}</span>
+              </h3>
+              <button
+                onClick={() => setActiveDashboardPreview(null)}
+                className="p-1.5 sm:p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 shrink-0"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={activeDashboardPreview.src}
+                alt={activeDashboardPreview.title}
+                className="w-full h-auto object-contain max-h-[70vh] mx-auto"
+              />
+            </div>
+            <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+              {activeDashboardPreview.description}
+            </p>
           </div>
         </div>
       )}

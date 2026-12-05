@@ -22,6 +22,7 @@ export const translations = {
     nav: {
       about: 'About',
       automation: 'AI & n8n',
+      bi: 'Power BI',
       projects: 'Systems',
       zaad: 'ZAAD POS',
       emdad: 'EMDAD ERP',
@@ -114,6 +115,50 @@ export const translations = {
           videoSrc: '/videos/hr-recruitment-n8n.mp4',
           videoWorkflowNote:
             'Workflow: Real-time Gmail intake, automated PDF resume parsing, LLM candidate scoring, and structured Google Sheets logging',
+        },
+      ],
+    },
+    biSection: {
+      badge: 'Interactive Analytics & Dashboards',
+      heading: 'Business Intelligence & Data Analytics (Power BI)',
+      subheading:
+        'Executive-ready Power BI reports built on cleaned, modeled operational datasets with DAX measures, dynamic slicers, and KPI tracking.',
+      viewPost: 'View LinkedIn Post',
+      clickToZoom: 'Click dashboard to zoom',
+      projects: [
+        {
+          id: 'uber-powerbi',
+          badgePrimary: 'Power BI Report',
+          badgeSecondary: '6-Page Interactive Model',
+          title: 'Uber Ride Operations & Revenue Analytics (Power BI)',
+          description:
+            'Cleaned and modeled 150,000+ raw trip records using Power Query and DAX to uncover peak demand hours, cancellation drivers, vehicle-type profitability, and regional revenue trends across a 6-page interactive report.',
+          imageSrc: '/images/uber-dashboard.jpg',
+          tags: [
+            'Power BI',
+            'Power Query',
+            'DAX',
+            'Data Modeling',
+            '150K+ Rows',
+          ],
+          linkedinUrl:
+            'https://www.linkedin.com/posts/gehad-qabel-aa287b266_dataanalytics-dashboarddesign-powerbi-activity-7365113794571710464-LVbu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEFEx1oBpworSR_0T2eXArzT1SIRr5W2v-k',
+        },
+        {
+          id: 'adidas-powerbi',
+          badgePrimary: 'Power BI Dashboard',
+          badgeSecondary: 'Retail Executive KPIs',
+          title: 'Adidas Retail Sales & Margin Performance Dashboard (Power BI)',
+          description:
+            'Built an executive sales performance dashboard tracking $899.9M in revenue, $332.13M operating profit, regional retailer performance, and sales channel distribution (In-store, Online, Outlet).',
+          imageSrc: '/images/adidas-dashboard.jpg',
+          tags: [
+            'Power BI',
+            'KPI Tracking',
+            'Data Visualization',
+            'Retail Analytics',
+          ],
+          linkedinUrl: 'https://lnkd.in/p/enuAM3Ji',
         },
       ],
     },
@@ -437,6 +482,7 @@ export const translations = {
     nav: {
       about: 'نبذة عني',
       automation: 'أتمتة AI و n8n',
+      bi: 'تحليلات Power BI',
       projects: 'الأنظمة',
       zaad: 'نظام زاد',
       emdad: 'إمداد ERP',
@@ -529,6 +575,50 @@ export const translations = {
           videoSrc: '/videos/hr-recruitment-n8n.mp4',
           videoWorkflowNote:
             'المسار: استقبال فوري عبر Gmail، قراءة وتحليل PDF تلقائياً، تقييم المرشحين بالذكاء الاصطناعي، وحفظ النتائج في Google Sheets',
+        },
+      ],
+    },
+    biSection: {
+      badge: 'لوحات ذكاء الأعمال والتحليلات التفاعلية',
+      heading: 'ذكاء الأعمال وتحليل البيانات (Power BI)',
+      subheading:
+        'تقارير Power BI تنفيذية مبنية على بيانات تشغيلية نظيفة ومنمذجة باستخدام Power Query و DAX مع مؤشرات أداء (KPIs) وفلاتر ديناميكية.',
+      viewPost: 'عرض المنشور على LinkedIn',
+      clickToZoom: 'اضغط للتكبير',
+      projects: [
+        {
+          id: 'uber-powerbi',
+          badgePrimary: 'تقرير Power BI',
+          badgeSecondary: 'نموذج تفاعلي من 6 صفحات',
+          title: 'تحليلات عمليات وإيرادات رحلات أوبر (Power BI)',
+          description:
+            'تنظيف ونمذجة أكثر من 150,000 سجل رحلة خام باستخدام Power Query و DAX لاكتشاف ساعات الذروة، وأسباب الإلغاء، وربحية كل فئة مركبات، واتجاهات الإيرادات الإقليمية عبر تقرير تفاعلي من 6 صفحات.',
+          imageSrc: '/images/uber-dashboard.jpg',
+          tags: [
+            'Power BI',
+            'Power Query',
+            'DAX',
+            'نمذجة البيانات',
+            '+150 ألف سجل',
+          ],
+          linkedinUrl:
+            'https://www.linkedin.com/posts/gehad-qabel-aa287b266_dataanalytics-dashboarddesign-powerbi-activity-7365113794571710464-LVbu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEFEx1oBpworSR_0T2eXArzT1SIRr5W2v-k',
+        },
+        {
+          id: 'adidas-powerbi',
+          badgePrimary: 'لوحة تحكم Power BI',
+          badgeSecondary: 'مؤشرات مبيعات التجزئة',
+          title: 'لوحة أداء مبيعات وهوامش ربح أديداس (Power BI)',
+          description:
+            'بناء لوحة تحكم تنفيذية لأداء المبيعات تتبع 899.9 مليون دولار إيرادات، و332.13 مليون دولار ربحاً تشغيلياً، وأداء الموزعين الإقليميين، وتوزيع قنوات البيع (المتاجر، الأونلاين، والأوتلت).',
+          imageSrc: '/images/adidas-dashboard.jpg',
+          tags: [
+            'Power BI',
+            'تتبع KPIs',
+            'تصور البيانات',
+            'تحليلات التجزئة',
+          ],
+          linkedinUrl: 'https://lnkd.in/p/enuAM3Ji',
         },
       ],
     },
