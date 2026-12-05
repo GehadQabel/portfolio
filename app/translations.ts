@@ -26,6 +26,7 @@ export const translations = {
       projects: 'Systems',
       zaad: 'ZAAD POS',
       emdad: 'EMDAD ERP',
+      experience: 'Experience',
       skills: 'Tech Stack',
       contact: 'Contact',
       openStatus: 'Open for Opportunities',
@@ -359,6 +360,92 @@ export const translations = {
       statusLabel: 'Status:',
       statusValue: 'Prototype Reference',
     },
+    experienceSection: {
+      badge: 'Verified Industry Experience',
+      heading: 'Experience & Internships',
+      subheading:
+        'Hands-on data analytics, BI modeling, and cross-functional engineering collaboration across active internships and independent client engagements.',
+      items: [
+        {
+          id: 'datapath',
+          isCurrent: true,
+          statusBadge: 'Present',
+          role: 'Data Analytics Intern',
+          company: 'DataPath • Internship',
+          period: 'Nov 2026 – Present',
+          location: 'Cairo, Egypt • Hybrid',
+          summary:
+            'Collaborating within a cross-functional data team (Data Engineers, Data Scientists, and Analysts) to build an end-to-end Egyptian market analytics solution:',
+          bullets: [
+            {
+              lead: 'Data Cleaning & QA:',
+              text: 'Executed data preprocessing, transformation, and quality auditing using Power Query on large-scale scraped market datasets (3,000–5,000+ records).',
+            },
+            {
+              lead: 'BI & KPI Modeling:',
+              text: 'Engineered dynamic DAX measures and business KPIs to power interactive Power BI dashboards and detect pricing anomalies.',
+            },
+            {
+              lead: 'Modern Data Stack Integration:',
+              text: 'Worked alongside engineering workflows utilizing Supabase for cloud database management, Docker for containerized environments, and Vercel for web application deployment.',
+            },
+          ],
+          tags: ['Power BI', 'Power Query', 'DAX', 'Supabase', 'Docker', 'Vercel'],
+        },
+        {
+          id: 'codealpha',
+          isCurrent: false,
+          statusBadge: 'Completed',
+          role: 'Data Analytics Intern (Project-Based)',
+          company: 'CodeAlpha • Internship',
+          period: 'Sep 2026 – Oct 2026',
+          location: 'Remote',
+          summary:
+            'Delivered an end-to-end web scraping, exploratory analysis, and interactive visualization project published on GitHub:',
+          bullets: [
+            {
+              lead: 'Web Scraping & Structuring:',
+              text: 'Collected and structured data for 1,000 books using Python, Requests, and BeautifulSoup.',
+            },
+            {
+              lead: 'Exploratory Data Analysis:',
+              text: 'Performed statistical analysis and EDA using Pandas to uncover pricing and rating patterns.',
+            },
+            {
+              lead: 'Interactive Dashboard:',
+              text: 'Built and deployed an interactive analytics app with Streamlit and Plotly featuring dynamic filters and KPI cards.',
+            },
+          ],
+          tags: ['Python', 'Pandas', 'BeautifulSoup', 'Streamlit', 'Plotly', 'GitHub'],
+        },
+        {
+          id: 'freelance',
+          isCurrent: true,
+          statusBadge: 'Ongoing',
+          role: 'Data Analyst (Project-Based & Competitions)',
+          company: 'Freelancer / Competitions',
+          period: 'Jan 2025 – Present',
+          location: 'Cairo, Egypt',
+          summary:
+            'Delivered actionable financial analytics for real businesses and excelled in competitive data challenges:',
+          bullets: [
+            {
+              lead: 'Financial Cost-Saving Analytics:',
+              text: 'Analyzed 6 months of financial records for a furniture company to uncover spending trends and cost-saving opportunities.',
+            },
+            {
+              lead: 'Executive Dashboards:',
+              text: 'Built interactive Power BI and Excel dashboards tracking expenses, categories, and operational performance trends.',
+            },
+            {
+              lead: 'Competitive Recognition:',
+              text: 'Ranked 1st out of 15 participants in a LinkedIn Data Analytics competition.',
+            },
+          ],
+          tags: ['Power BI', 'Excel (Power Query)', 'Financial Analytics', 'KPI Storytelling'],
+        },
+      ],
+    },
     skills: {
       heading: 'Technical Skills & Software Engineering Expertise',
       subheading:
@@ -443,9 +530,9 @@ export const translations = {
           desc: 'Faculty of Computer Science & IT, EELU (2022–2026) — Graduated Excellent with Honors.',
         },
         {
-          badge: 'Data Pipeline',
-          title: 'CodeAlpha Analytics Intern',
-          desc: 'Scraped & analyzed 1,000+ records via Python (Pandas, BeautifulSoup) and shipped a live Streamlit + Plotly dashboard.',
+          badge: 'Commercial Product',
+          title: 'Sold ZAAD POS to First Client',
+          desc: 'Turned an offline-first Windows desktop retail system into a commercial product delivered to its first paying retail client.',
         },
       ],
       secondaryLabel: 'Additional Verified Data & BI Stack:',
@@ -509,6 +596,7 @@ export const translations = {
       projects: 'الأنظمة',
       zaad: 'نظام زاد',
       emdad: 'إمداد ERP',
+      experience: 'الخبرات',
       skills: 'المهارات',
       contact: 'تواصل معي',
       openStatus: 'متاح للعمل والمشاريع',
@@ -842,6 +930,92 @@ export const translations = {
       statusLabel: 'الحالة:',
       statusValue: 'نموذج مرجعي',
     },
+    experienceSection: {
+      badge: 'الخبرة العملية والتدريبات',
+      heading: 'الخبرة العملية والتدريبات (Internships)',
+      subheading:
+        'خبرة عملية في تحليل البيانات، ونمذجة ذكاء الأعمال، والعمل ضمن فرق هندسية متكاملة عبر تدريبات احترافية ومشاريع أعمال حقيقية.',
+      items: [
+        {
+          id: 'datapath',
+          isCurrent: true,
+          statusBadge: 'حالياً',
+          role: 'متدرب تحليل البيانات — Data Analytics Intern',
+          company: 'DataPath • تدريب عملي (Internship)',
+          period: 'نوفمبر 2026 – حتى الآن',
+          location: 'القاهرة، مصر • هجين (Hybrid)',
+          summary:
+            'التعاون ضمن فريق بيانات متعدد التخصصات (مهندسي بيانات، علماء بيانات، ومحللين) لبناء حل تحليلي متكامل للسوق المصري:',
+          bullets: [
+            {
+              lead: 'تنظيف البيانات وضمان الجودة:',
+              text: 'تنفيذ المعالجة المسبقة والتحويل والتدقيق باستخدام Power Query على بيانات سوق مسحوبة واسعة النطاق (3,000–5,000+ سجل).',
+            },
+            {
+              lead: 'نمذجة ذكاء الأعمال ومؤشرات الأداء:',
+              text: 'بناء مقاييس DAX ديناميكية ومؤشرات KPIs لتشغيل لوحات Power BI تفاعلية واكتشاف الشذوذ في التسعير.',
+            },
+            {
+              lead: 'التكامل مع بيئة البيانات الحديثة:',
+              text: 'العمل بجانب مسارات هندسية تعتمد على Supabase لإدارة قواعد البيانات السحابية، و Docker لبيئات الحاويات، و Vercel لنشر تطبيقات الويب.',
+            },
+          ],
+          tags: ['Power BI', 'Power Query', 'DAX', 'Supabase', 'Docker', 'Vercel'],
+        },
+        {
+          id: 'codealpha',
+          isCurrent: false,
+          statusBadge: 'مكتمل',
+          role: 'متدرب تحليل البيانات (عن بُعد)',
+          company: 'CodeAlpha • تدريب عملي',
+          period: 'سبتمبر 2026 – أكتوبر 2026',
+          location: 'عن بُعد (Remote)',
+          summary:
+            'تنفيذ مشروع متكامل لاستخلاص البيانات والتحليل الاستكشافي وبناء لوحة تحكم تفاعلية منشورة على GitHub:',
+          bullets: [
+            {
+              lead: 'استخلاص وهيكلة البيانات:',
+              text: 'جمع وتنظيم بيانات 1,000 كتاب باستخدام Python و Requests و BeautifulSoup.',
+            },
+            {
+              lead: 'التحليل الاستكشافي (EDA):',
+              text: 'إجراء التحليل الإحصائي واستخراج الأنماط باستخدام مكتبة Pandas.',
+            },
+            {
+              lead: 'لوحة تحكم تفاعلية:',
+              text: 'تطوير ونشر تطبيق تحليلات تفاعلي باستخدام Streamlit و Plotly بفلاتر ديناميكية ومؤشرات أداء.',
+            },
+          ],
+          tags: ['Python', 'Pandas', 'BeautifulSoup', 'Streamlit', 'Plotly', 'GitHub'],
+        },
+        {
+          id: 'freelance',
+          isCurrent: true,
+          statusBadge: 'مستمر',
+          role: 'محلل بيانات (مشاريع حرة ومسابقات)',
+          company: 'عمل حر / مسابقات تحليل البيانات',
+          period: 'يناير 2025 – حتى الآن',
+          location: 'القاهرة، مصر',
+          summary:
+            'تقديم تحليلات مالية عملية لشركات حقيقية وتحقيق مراكز متقدمة في تحديات البيانات:',
+          bullets: [
+            {
+              lead: 'تحليل مالي وخفض التكاليف:',
+              text: 'تحليل 6 أشهر من البيانات المالية لشركة أثاث حقيقية لاكتشاف اتجاهات الصرف وفرص التوفير.',
+            },
+            {
+              lead: 'لوحات متابعة تنفيذية:',
+              text: 'بناء لوحات Power BI و Excel تفاعلية لتتبع المصروفات والفئات وأداء الإدارة.',
+            },
+            {
+              lead: 'التميز في المسابقات:',
+              text: 'تحقيق المركز الأول من بين 15 مشاركاً في مسابقة تحليل البيانات على LinkedIn.',
+            },
+          ],
+          tags: ['Power BI', 'Excel (Power Query)', 'التحليل المالي', 'سرد البيانات'],
+        },
+      ],
+    },
     skills: {
       heading: 'المهارات التقنية والخبرات الهندسية',
       subheading:
@@ -926,9 +1100,9 @@ export const translations = {
           desc: 'كلية الحاسبات وتكنولوجيا المعلومات، الجامعة المصرية للتعلم الإلكتروني (EELU) 2022–2026.',
         },
         {
-          badge: 'خط بيانات بايثون',
-          title: 'تدريب تحليل البيانات — CodeAlpha',
-          desc: 'استخلاص وتحليل +1,000 سجل باستخدام Python (Pandas و BeautifulSoup) وإطلاق لوحة Streamlit و Plotly.',
+          badge: 'منتج تجاري',
+          title: 'بيع نظام ZAAD POS لأول عميل',
+          desc: 'تحويل نظام إدارة التجزئة المكتبي العامل بدون إنترنت إلى منتج تجاري فعلي تم بيعه وتسليمه لأول عميل.',
         },
       ],
       secondaryLabel: 'خبرات بيانات وذكاء أعمال إضافية:',
