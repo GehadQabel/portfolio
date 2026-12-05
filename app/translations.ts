@@ -16,8 +16,8 @@ export const translations = {
   en: {
     brand: {
       name: 'Gehad Qabel',
-      badge: 'Data & AI Automation',
-      subtitle: 'BI, n8n Workflows & Enterprise Systems',
+      badge: 'Analytics Engineer',
+      subtitle: 'AI & BI Solutions • Python • SQL • Power BI • n8n',
     },
     nav: {
       about: 'About',
@@ -39,7 +39,7 @@ export const translations = {
       topBadge: 'Automated Data Pipelines, BI & Enterprise Systems',
       greetingPrefix: "Hi, I'm",
       name: 'Gehad Qabel',
-      roleSubtitle: 'Data & AI Automation Specialist | Business Intelligence & Enterprise Systems',
+      roleSubtitle: 'Analytics Engineer | AI & BI Solutions • Python • SQL • Power BI • n8n Automation',
       bio: 'I design and build automated data pipelines, AI workflows (n8n, Gemini/LLMs), interactive BI dashboards, and reliable ERP/POS business systems that turn raw operational data into automated executive decisions.',
       ctaExplore: 'Explore Flagship Work',
       ctaCv: 'Download Full CV',
@@ -49,13 +49,13 @@ export const translations = {
         { title: 'Commercial ERP', subtitle: 'Sold to Retail Client' },
       ],
       profileCard: {
-        role: 'Data & AI Automation Specialist',
+        role: 'Analytics Engineer | AI & BI Solutions',
         bullets: [
           'n8n Workflows & AI Agent Automation',
           'Power BI, SQL & Python Analytics',
           'Windows Desktop & ERP Architecture',
         ],
-        bottomPrompt: 'View AI Workflows, ZAAD POS & EMDAD ERP Below',
+        bottomPrompt: 'View AI Workflows, Power BI & Systems Below',
       },
     },
     automationSection: {
@@ -425,6 +425,29 @@ export const translations = {
           ],
         },
       ],
+      credentialsHeading: 'Credentials, Leadership & Recognition',
+      credentials: [
+        {
+          badge: '1st Place (1/15)',
+          title: 'LinkedIn Data Analytics Competition',
+          desc: 'Ranked 1st out of 15 participants for end-to-end business analysis and executive KPI storytelling.',
+        },
+        {
+          badge: 'Leadership',
+          title: 'Talent Ambassador @ ATC',
+          desc: 'Representing tech talent, fostering community engagement, and bridging analytics & engineering initiatives.',
+        },
+        {
+          badge: 'GPA 3.7 / 4.0',
+          title: 'B.Sc. Computer Science (Honors)',
+          desc: 'Faculty of Computer Science & IT, EELU (2022–2026) — Graduated Excellent with Honors.',
+        },
+        {
+          badge: 'Data Pipeline',
+          title: 'CodeAlpha Analytics Intern',
+          desc: 'Scraped & analyzed 1,000+ records via Python (Pandas, BeautifulSoup) and shipped a live Streamlit + Plotly dashboard.',
+        },
+      ],
       secondaryLabel: 'Additional Verified Data & BI Stack:',
       secondaryItems: [
         'Streamlit & Plotly',
@@ -434,7 +457,7 @@ export const translations = {
     },
     modals: {
       cvTitle: 'Gehad Qabel — Official Curriculum Vitae',
-      cvSubtitle: 'Data & AI Automation Specialist • 2 Pages Official Resume',
+      cvSubtitle: 'Analytics Engineer | AI & BI Solutions • 2 Pages Official Resume',
       openNewTab: 'Open in New Tab',
       downloadPdf: 'Download PDF',
       downloadShort: 'Download (.pdf)',
@@ -476,8 +499,8 @@ export const translations = {
   ar: {
     brand: {
       name: 'جهاد قابل',
-      badge: 'البيانات وأتمتة AI',
-      subtitle: 'ذكاء الأعمال، أتمتة n8n وأنظمة المؤسسات',
+      badge: 'مهندس تحليلات البيانات',
+      subtitle: 'حلول الذكاء الاصطناعي و BI • Python • SQL • n8n',
     },
     nav: {
       about: 'نبذة عني',
@@ -499,7 +522,7 @@ export const translations = {
       topBadge: 'أتمتة تدفقات البيانات، ذكاء الأعمال، وأنظمة المؤسسات',
       greetingPrefix: 'أهلاً، أنا',
       name: 'جهاد قابل',
-      roleSubtitle: 'أخصائي تحليل البيانات وأتمتة الذكاء الاصطناعي | ذكاء الأعمال وأنظمة المؤسسات',
+      roleSubtitle: 'مهندس تحليلات البيانات | حلول AI وذكاء الأعمال • Python • SQL • Power BI • أتمتة n8n',
       bio: 'أقوم بتصميم وبناء خطوط بيانات مؤتمتة، ومسارات عمل بالذكاء الاصطناعي (n8n و Gemini/LLMs)، ولوحات تحكم تفاعلية لذكاء الأعمال، بالإضافة إلى أنظمة إدارة موارد المؤسسات ونقاط البيع الموثوقة (ERP/POS) التي تحول البيانات التشغيلية الخام إلى قرارات تنفيذية مؤتمتة.',
       ctaExplore: 'استعرض أبرز الأعمال',
       ctaCv: 'تحميل السيرة الذاتية (PDF)',
@@ -509,13 +532,13 @@ export const translations = {
         { title: 'أنظمة ERP تجارية', subtitle: 'مُباع لأول عميل فعلي' },
       ],
       profileCard: {
-        role: 'أخصائي البيانات وأتمتة الذكاء الاصطناعي',
+        role: 'مهندس تحليلات البيانات | حلول AI و BI',
         bullets: [
           'أتمتة مسارات n8n ووكلاء الذكاء الاصطناعي',
           'تحليل البيانات بلوحات Power BI و SQL و Python',
           'هندسة تطبيقات سطح المكتب وأنظمة ERP',
         ],
-        bottomPrompt: 'تصفح مشاريع الأتمتة والأنظمة بالأسفل',
+        bottomPrompt: 'تصفح مشاريع الأتمتة و Power BI والأنظمة بالأسفل',
       },
     },
     automationSection: {
@@ -885,6 +908,29 @@ export const translations = {
           ],
         },
       ],
+      credentialsHeading: 'الاعتمادات، القيادة والتميز',
+      credentials: [
+        {
+          badge: 'المركز الأول (1/15)',
+          title: 'مسابقة LinkedIn لتحليل البيانات',
+          desc: 'الحصول على المركز الأول من بين 15 مشاركاً في تحليل الأعمال وصياغة مؤشرات الأداء التنفيذية.',
+        },
+        {
+          badge: 'القيادة المجتمعية',
+          title: 'سفير المواهب — Talent Ambassador @ ATC',
+          desc: 'تمثيل المواهب التقنية، وتعزيز التفاعل المجتمعي، والربط بين مبادرات البيانات والهندسة.',
+        },
+        {
+          badge: 'معدل 3.7 / 4.0',
+          title: 'بكالوريوس علوم الحاسب (امتياز مع مرتبة الشرف)',
+          desc: 'كلية الحاسبات وتكنولوجيا المعلومات، الجامعة المصرية للتعلم الإلكتروني (EELU) 2022–2026.',
+        },
+        {
+          badge: 'خط بيانات بايثون',
+          title: 'تدريب تحليل البيانات — CodeAlpha',
+          desc: 'استخلاص وتحليل +1,000 سجل باستخدام Python (Pandas و BeautifulSoup) وإطلاق لوحة Streamlit و Plotly.',
+        },
+      ],
       secondaryLabel: 'خبرات بيانات وذكاء أعمال إضافية:',
       secondaryItems: [
         'Streamlit و Plotly',
@@ -894,7 +940,7 @@ export const translations = {
     },
     modals: {
       cvTitle: 'جهاد قابل — السيرة الذاتية الرسمية',
-      cvSubtitle: 'أخصائي البيانات وأتمتة AI • السيرة الذاتية الرسمية (صفحتان)',
+      cvSubtitle: 'مهندس تحليلات البيانات | حلول AI و BI • السيرة الذاتية (صفحتان)',
       openNewTab: 'فتح في تبويب جديد',
       downloadPdf: 'تحميل PDF',
       downloadShort: 'تحميل (.pdf)',

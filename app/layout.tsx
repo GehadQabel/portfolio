@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Gehad Qabel • Data & AI Automation Specialist | BI & Enterprise Systems',
-  description: 'Portfolio of Gehad Qabel — Data & AI Automation Specialist building automated n8n & LLM workflows, Power BI & Python analytics dashboards, and reliable ERP/POS business systems.',
+  title: 'Gehad Qabel • Analytics Engineer | AI & BI Solutions • n8n & Enterprise Systems',
+  description: 'Portfolio of Gehad Qabel — Analytics Engineer specializing in AI & BI Solutions (Python, SQL, Power BI, n8n Automation) and Enterprise ERP/Desktop Systems.',
 };
 
 export default function RootLayout({

@@ -32,6 +32,7 @@ import {
   Bot,
   Languages,
   BarChart3,
+  Award,
 } from 'lucide-react';
 import { translations, type Lang } from './translations';
 
@@ -469,13 +470,19 @@ export default function PortfolioPage() {
                         workflow: project.videoWorkflowNote,
                       })
                     }
-                    className={`w-full px-5 py-2.5 rounded-xl text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
+                    className={`w-full px-5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
                       index === 0
-                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 shadow-sky-500/20'
-                        : 'bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 border border-slate-800 dark:border-slate-700'
+                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white shadow-sky-500/20'
+                        : 'bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 shadow-sm'
                     }`}
                   >
-                    <Play className="w-4 h-4 text-emerald-400" />
+                    <Play
+                      className={`w-4 h-4 ${
+                        index === 0
+                          ? 'text-emerald-300'
+                          : 'text-emerald-600 dark:text-emerald-400'
+                      }`}
+                    />
                     <span>{t.automationSection.watchDemo}</span>
                   </button>
                 </div>
@@ -574,13 +581,19 @@ export default function PortfolioPage() {
                     href={project.linkedinUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className={`w-full px-5 py-2.5 rounded-xl text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
+                    className={`w-full px-5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all ${
                       index === 0
-                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 shadow-sky-500/20'
-                        : 'bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 border border-slate-800 dark:border-slate-700'
+                        ? 'bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white shadow-sky-500/20'
+                        : 'bg-white hover:bg-sky-50 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 shadow-sm'
                     }`}
                   >
-                    <Linkedin className="w-4 h-4 text-sky-300 dark:text-sky-400" />
+                    <Linkedin
+                      className={`w-4 h-4 ${
+                        index === 0
+                          ? 'text-sky-200'
+                          : 'text-[#0A66C2] dark:text-sky-400'
+                      }`}
+                    />
                     <span>{t.biSection.viewPost}</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-80" />
                   </a>
@@ -691,9 +704,9 @@ export default function PortfolioPage() {
                       workflow: t.zaad.videoWorkflowNote,
                     })
                   }
-                  className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all border border-slate-800 dark:border-slate-700"
+                  className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all"
                 >
-                  <Play className="w-4 h-4 text-emerald-400" />
+                  <Play className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   <span>{t.zaad.btnVideo}</span>
                 </button>
 
@@ -789,13 +802,13 @@ export default function PortfolioPage() {
             </div>
 
             {/* Architecture Diagram Visualization */}
-            <div className="p-4 sm:p-6 bg-slate-900 text-white rounded-2xl space-y-4">
+            <div className="p-4 sm:p-6 bg-slate-100/90 dark:bg-slate-900 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-800 rounded-2xl space-y-4 transition-colors duration-300">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2">
-                  <Code2 className="w-4 h-4 text-sky-400" />
+                <h4 className="text-xs font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider flex items-center gap-2">
+                  <Code2 className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                   {t.zaad.archHeading}
                 </h4>
-                <span className="text-[10px] sm:text-[11px] font-mono font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded border border-emerald-500/20 self-start sm:self-auto">
+                <span className="text-[10px] sm:text-[11px] font-mono font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-500/10 px-2.5 py-0.5 rounded border border-emerald-200 dark:border-emerald-500/20 self-start sm:self-auto">
                   {t.zaad.archBadge}
                 </span>
               </div>
@@ -805,27 +818,31 @@ export default function PortfolioPage() {
                 {t.zaad.archLayers.map((layer, idx) => (
                   <div
                     key={idx}
-                    className="p-3 sm:p-3.5 bg-slate-800/80 rounded-xl border border-slate-700 text-xs"
+                    className="p-3 sm:p-3.5 bg-white dark:bg-slate-800/80 rounded-xl border border-slate-200 dark:border-slate-700 text-xs shadow-sm"
                   >
                     <span
                       className={`text-[10px] font-mono block mb-1 ${
-                        idx === 3 ? 'text-emerald-400' : 'text-sky-400'
+                        idx === 3
+                          ? 'text-emerald-700 dark:text-emerald-400'
+                          : 'text-sky-700 dark:text-sky-400'
                       }`}
                     >
                       {layer.label}
                     </span>
-                    <strong className="text-white font-bold block text-xs sm:text-sm">
+                    <strong className="text-slate-900 dark:text-white font-bold block text-xs sm:text-sm">
                       {layer.title}
                     </strong>
-                    <span className="text-[10px] text-slate-400">{layer.sub}</span>
+                    <span className="text-[10px] text-slate-500 dark:text-slate-400">
+                      {layer.sub}
+                    </span>
                   </div>
                 ))}
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 text-xs text-slate-300 pt-2 border-t border-slate-800">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 text-xs text-slate-700 dark:text-slate-300 pt-2 border-t border-slate-200 dark:border-slate-800">
                 {t.zaad.archHighlights.map((highlight, idx) => (
                   <div key={idx} className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>{highlight}</span>
                   </div>
                 ))}
@@ -901,7 +918,7 @@ export default function PortfolioPage() {
                   href="https://github.com/GehadQabel/emdad-erp"
                   target="_blank"
                   rel="noreferrer"
-                  className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all border border-slate-800 dark:border-slate-700"
+                  className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white dark:border-slate-700 text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all"
                 >
                   <Github className="w-4 h-4" />
                   <span>{t.emdad.btnGithub}</span>
@@ -1074,6 +1091,32 @@ export default function PortfolioPage() {
                 </div>
               );
             })}
+          </div>
+
+          {/* Verified Credentials, Leadership & Recognition */}
+          <div className="space-y-4">
+            <h3 className="text-sm font-black text-slate-800 dark:text-slate-200 flex items-center gap-2">
+              <Award className="w-4 h-4 text-amber-500 shrink-0" />
+              <span>{t.skills.credentialsHeading}</span>
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {t.skills.credentials.map((cred, idx) => (
+                <div
+                  key={idx}
+                  className="p-4 bg-white dark:bg-slate-800/90 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-2"
+                >
+                  <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-[10px] font-bold">
+                    {cred.badge}
+                  </span>
+                  <h4 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug">
+                    {cred.title}
+                  </h4>
+                  <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {cred.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Secondary Verified Experience */}
