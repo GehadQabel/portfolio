@@ -66,6 +66,7 @@ export default function PortfolioPage() {
   const [activeDashboardPreview, setActiveDashboardPreview] =
     useState<DashboardPreviewState | null>(null);
   const [selectedScreenshotIndex, setSelectedScreenshotIndex] = useState(0);
+  const [selectedNexoraIndex, setSelectedNexoraIndex] = useState(0);
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [lang, setLang] = useState<Lang>('en');
 
@@ -506,6 +507,144 @@ export default function PortfolioPage() {
               {t.biSection.subheading}
             </p>
           </div>
+
+          {/* Featured Interactive Web BI Card: NEXORA */}
+          <article className="glass-card glass-card-hover rounded-3xl p-5 sm:p-8 border-2 border-sky-300/80 dark:border-sky-800/80 shadow-xl space-y-6">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+              {/* Left Info (6 cols) */}
+              <div className="lg:col-span-6 space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="px-3 py-1 rounded-full bg-sky-100 dark:bg-sky-950/80 text-sky-900 dark:text-sky-300 text-xs font-bold border border-sky-200 dark:border-sky-800 flex items-center gap-1.5">
+                    <Globe className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" />
+                    <span>{t.biSection.nexora.badgePrimary}</span>
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold border border-emerald-200 dark:border-emerald-800 flex items-center gap-1.5">
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                    <span>{t.biSection.nexora.badgeSecondary}</span>
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-800 dark:text-indigo-300 text-xs font-bold border border-indigo-200 dark:border-indigo-800">
+                    {t.biSection.nexora.badgeDataset}
+                  </span>
+                </div>
+
+                <div>
+                  <h3 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white leading-snug">
+                    {t.biSection.nexora.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-sky-700 dark:text-sky-400 font-bold mt-1">
+                    {t.biSection.nexora.subtitle}
+                  </p>
+                </div>
+
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  {t.biSection.nexora.description}
+                </p>
+
+                {/* KPI Highlights */}
+                <div className="grid grid-cols-3 gap-2.5">
+                  {t.biSection.nexora.kpis.map((kpi, idx) => (
+                    <div
+                      key={idx}
+                      className="p-2.5 sm:p-3 rounded-2xl bg-slate-100/90 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-center"
+                    >
+                      <span className="text-xs sm:text-sm font-black text-slate-900 dark:text-white font-mono block">
+                        {kpi.value}
+                      </span>
+                      <span className="text-[10px] sm:text-[11px] text-slate-500 dark:text-slate-400 font-semibold leading-tight block mt-0.5">
+                        {kpi.label}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Tech Tags */}
+                <div className="flex flex-wrap gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200">
+                  {t.biSection.nexora.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="px-2.5 py-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Demo Account Hint */}
+                <div className="p-3 rounded-2xl bg-sky-50/90 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800/70 text-[11px] sm:text-xs text-sky-900 dark:text-sky-200 font-medium leading-relaxed">
+                  {t.biSection.nexora.demoTip}
+                </div>
+              </div>
+
+              {/* Right Interactive 5-Screen Preview + Live App CTA (6 cols) */}
+              <div className="lg:col-span-6 space-y-3">
+                {/* Active Screenshot Frame */}
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveDashboardPreview({
+                      title: t.biSection.nexora.title,
+                      src: t.biSection.nexora.screenshots[selectedNexoraIndex]
+                        .src,
+                      description:
+                        t.biSection.nexora.screenshots[selectedNexoraIndex]
+                          .caption,
+                    })
+                  }
+                  className="group relative w-full rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-950 aspect-[16/9] flex items-center justify-center shadow-lg cursor-zoom-in"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={
+                      t.biSection.nexora.screenshots[selectedNexoraIndex].src
+                    }
+                    alt={
+                      t.biSection.nexora.screenshots[selectedNexoraIndex].label
+                    }
+                    className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                  <span className="absolute bottom-2.5 end-2.5 px-2.5 py-1 rounded-lg bg-slate-900/80 text-white text-[10px] font-bold backdrop-blur-sm opacity-90 group-hover:opacity-100 flex items-center gap-1">
+                    <ImageIcon className="w-3 h-3 text-sky-400" />
+                    <span>{t.biSection.clickToZoom}</span>
+                  </span>
+                </button>
+
+                {/* Active Screen Caption */}
+                <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 font-medium text-center">
+                  {t.biSection.nexora.screenshots[selectedNexoraIndex].caption}
+                </p>
+
+                {/* 5-Screen Selector Pills */}
+                <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+                  {t.biSection.nexora.screenshots.map((shot, sIdx) => (
+                    <button
+                      key={shot.src}
+                      type="button"
+                      onClick={() => setSelectedNexoraIndex(sIdx)}
+                      className={`px-3 py-1.5 rounded-xl text-[11px] font-bold whitespace-nowrap transition-all shrink-0 ${
+                        selectedNexoraIndex === sIdx
+                          ? 'bg-sky-600 text-white shadow-sm'
+                          : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:text-slate-900 dark:hover:text-white'
+                      }`}
+                    >
+                      {shot.label}
+                    </button>
+                  ))}
+                </div>
+
+                {/* Launch Live App CTA */}
+                <a
+                  href={t.biSection.nexora.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="w-full px-5 py-3 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-500 hover:to-indigo-500 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md shadow-sky-500/20 transition-all"
+                >
+                  <Globe className="w-4 h-4 text-sky-200" />
+                  <span>{t.biSection.nexora.btnLaunch}</span>
+                  <ExternalLink className="w-3.5 h-3.5 opacity-85" />
+                </a>
+              </div>
+            </div>
+          </article>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
             {t.biSection.projects.map((project) => (

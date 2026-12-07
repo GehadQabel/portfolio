@@ -121,11 +121,64 @@ export const translations = {
     },
     biSection: {
       badge: 'Interactive Analytics & Dashboards',
-      heading: 'Business Intelligence & Data Analytics (Power BI)',
+      heading: 'Business Intelligence & Data Analytics (Power BI & Web BI)',
       subheading:
-        'Executive-ready Power BI reports built on cleaned, modeled operational datasets with DAX measures, dynamic slicers, and KPI tracking.',
+        'Executive-ready Power BI reports and interactive Web BI platforms built on cleaned operational datasets with DAX measures, Row-Level Security (RLS), and KPI tracking.',
       viewPost: 'View LinkedIn Post',
       clickToZoom: 'Click dashboard to zoom',
+      nexora: {
+        badgePrimary: 'Interactive Web BI',
+        badgeSecondary: 'Row-Level Security (RLS)',
+        badgeDataset: '3,000-Record Excel Dataset',
+        title: 'NEXORA — Enterprise Sales & RLS Analytics Platform',
+        subtitle: 'Multi-Branch Sales Intelligence • HTML / Lovable Interactive BI Prototype',
+        description:
+          'Transformed a 3,000-record multi-branch Excel sales dataset (EGP 85.2M Net Sales, +EGP 16.2M Net Profit, 19.0% margin across Cairo, Alexandria, and Mansoura) into an interactive analytics workspace implementing Row-Level Security (RLS). Super Admin views all 3,000 records, while Branch Managers only access their scoped 1,000 branch orders—complete with return-rate intelligence alerts, permission matrix, audit logs, and CSV exports.',
+        kpis: [
+          { value: 'EGP 85.2M', label: 'Net Sales (19.0% Margin)' },
+          { value: '3,000 Rows', label: '1,000 Orders / Branch RLS' },
+          { value: '4 Demo Roles', label: 'Super Admin & Branch Mgrs' },
+        ],
+        demoTip:
+          'Demo Tip: On the sign-in page, click any 1-click Demo Account (SUPER ADMIN, CAIRO MGR, ALEX MGR, or MANSOURA MGR) to test Row-Level Security live.',
+        btnLaunch: 'Launch Live App',
+        tags: [
+          'Row-Level Security (RLS)',
+          'Excel Dataset (3K Rows)',
+          'Branch Margin Analytics',
+          'HTML / Lovable Web UI',
+          'RBAC Access Control',
+          'CSV Reporting',
+        ],
+        screenshots: [
+          {
+            label: 'Executive Dashboard',
+            src: '/images/nexora-executive.jpg',
+            caption: 'Executive Dashboard Workspace — EGP 85.2M Net Sales, Sales Trend & Deterministic Insights',
+          },
+          {
+            label: 'Branch Matrix',
+            src: '/images/nexora-branches.jpg',
+            caption: 'Branch Performance — Cairo (26.0% margin), Alexandria (18.1%), and Mansoura (11.5%)',
+          },
+          {
+            label: 'RLS Users & Scope',
+            src: '/images/nexora-rls-users.jpg',
+            caption: 'User Accounts & Row-Level Security Scope Assignment (Super Admin vs Branch Managers)',
+          },
+          {
+            label: 'Reports & Exports',
+            src: '/images/nexora-reports.jpg',
+            caption: 'Reports & Export Center — Scoped Executive Summary, Branch Matrix & Product Margin CSVs',
+          },
+          {
+            label: 'Transactions Log',
+            src: '/images/nexora-transactions.jpg',
+            caption: 'Transactions Workspace — 3,000 Authorized Records dynamically filtered by RLS context',
+          },
+        ],
+        liveUrl: 'https://enterprisesalesanalyticsdashboard-eight.vercel.app/',
+      },
       projects: [
         {
           id: 'uber-powerbi',
@@ -691,11 +744,64 @@ export const translations = {
     },
     biSection: {
       badge: 'لوحات ذكاء الأعمال والتحليلات التفاعلية',
-      heading: 'ذكاء الأعمال وتحليل البيانات (Power BI)',
+      heading: 'ذكاء الأعمال وتحليل البيانات (Power BI & Web BI)',
       subheading:
-        'تقارير Power BI تنفيذية مبنية على بيانات تشغيلية نظيفة ومنمذجة باستخدام Power Query و DAX مع مؤشرات أداء (KPIs) وفلاتر ديناميكية.',
+        'تقارير Power BI تنفيذية ومنصات ذكاء أعمال تفاعلية مبنية على بيانات تشغيلية منظمة مع مقاييس DAX وأمن البيانات على مستوى الصفوف (RLS) ومؤشرات الأداء.',
       viewPost: 'عرض المنشور على LinkedIn',
       clickToZoom: 'اضغط للتكبير',
+      nexora: {
+        badgePrimary: 'منصة Web BI تفاعلية',
+        badgeSecondary: 'أمن الصفوف (RLS)',
+        badgeDataset: 'بيانات إكسيل (3,000 سجل)',
+        title: 'NEXORA — منصة تحليلات المبيعات وأمن البيانات (RLS)',
+        subtitle: 'ذكاء مبيعات متعدد الفروع • نموذج تفاعلي مبني بـ HTML / Lovable UI',
+        description:
+          'تحويل ملف بيانات مبيعات إكسيل مكون من 3,000 سجل عبر 3 فروع (صافي مبيعات 85.2 مليون جنيه، صافي ربح +16.2 مليون جنيه بهامش 19.0% في القاهرة والإسكندرية والمنصورة) إلى منصة تحليلات تفاعلية تطبق مبدأ Row-Level Security (RLS). يرى الـ Super Admin كافة الـ 3,000 سجل، بينما يقتصر وصول مدير كل فرع على 1,000 طلب الخاصة بفرعه فقط — مع تنبيهات المرتجعات (16.4%) ومصفوفة الصلاحيات وتصدير تقارير CSV.',
+        kpis: [
+          { value: '85.2M ج.م', label: 'صافي المبيعات (هامش 19.0%)' },
+          { value: '3,000 سجل', label: '1,000 طلب لكل فرع (RLS)' },
+          { value: '4 صلاحيات', label: 'Super Admin و 3 مديري فروع' },
+        ],
+        demoTip:
+          'ملاحظة للتجربة: في صفحة تسجيل الدخول، اضغط على أي حساب تجريبي جاهز (SUPER ADMIN أو CAIRO MGR أو ALEX MGR أو MANSOURA MGR) لتجربة مبدأ الـ RLS مباشرة.',
+        btnLaunch: 'تشغيل المنصة الحية',
+        tags: [
+          'أمن الصفوف (RLS)',
+          'بيانات Excel (3K سجل)',
+          'تحليل هوامش الفروع',
+          'واجهة HTML / Lovable',
+          'صلاحيات الوصول RBAC',
+          'تقارير CSV',
+        ],
+        screenshots: [
+          {
+            label: 'لوحة الإدارة التنفيذية',
+            src: '/images/nexora-executive.jpg',
+            caption: 'لوحة التحكم التنفيذية — مبيعات 85.2 مليون ج.م، اتجاه المبيعات والتنبيهات الذكية',
+          },
+          {
+            label: 'ربحية الفروع',
+            src: '/images/nexora-branches.jpg',
+            caption: 'مقارنة الفروع — القاهرة (هامش 26.0%)، الإسكندرية (18.1%)، والمنصورة (11.5%)',
+          },
+          {
+            label: 'صلاحيات RLS',
+            src: '/images/nexora-rls-users.jpg',
+            caption: 'إدارة حسابات المستخدمين ونطاقات أمن الصفوف (Super Admin مقابل مديري الفروع)',
+          },
+          {
+            label: 'مركز التقارير',
+            src: '/images/nexora-reports.jpg',
+            caption: 'مركز التقارير والتصدير — تصدير CSV لملخصات الفروع وهوامش المنتجات حسب الصلاحية',
+          },
+          {
+            label: 'سجل المعاملات',
+            src: '/images/nexora-transactions.jpg',
+            caption: 'سجل المعاملات — 3,000 معاملة مفلترة ديناميكياً وفق سياق صلاحية المستخدم (RLS)',
+          },
+        ],
+        liveUrl: 'https://enterprisesalesanalyticsdashboard-eight.vercel.app/',
+      },
       projects: [
         {
           id: 'uber-powerbi',
